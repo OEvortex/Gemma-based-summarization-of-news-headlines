@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Sunset:** This project is no longer maintained.
+> Modern provider/search tooling lives in `llm4free`.
+
 # Gemma-based Summarization of News Headlines
 
 This project utilizes the Gemma language model for summarizing news headlines. It combines free webscout search and the Hugging Face library to achieve this task.
